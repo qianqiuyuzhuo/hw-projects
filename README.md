@@ -1,3 +1,4 @@
+[![GitHub](https://img.shields.io/badge/GitHub-qianqiuyuzhuo-181717?style=flat-square&logo=github)](https://github.com/qianqiuyuzhuo/hw-projects)
 # 电子设计硬件项目合集
 
 本仓库包含多个电子设计硬件项目的源文件和 PCB 工程。
