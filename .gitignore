@@ -1,0 +1,14 @@
+# Multisim 临时文件
+*.ms14_log
+*.ms14_log.*
+*.tmp
+*.bak
+
+# 其他
+*.zip
+*.rar
+*.7z
+*.docx
+*.doc
+*.pdf
+*.pptx
